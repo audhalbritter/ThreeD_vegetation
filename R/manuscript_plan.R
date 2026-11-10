@@ -20,6 +20,16 @@ manuscript_plan <- list(
     name = manuscript_stats,
     command = {
       source("R/functions/manuscript_stats.R", local = TRUE)
+      # Objects referenced by manuscript inline code / setup chunks
+      list(
+        summer_site_temp_diff,
+        standing_biomass_model_output,
+        n_calibration_biomass_plots,
+        mean_carex_cover_pct,
+        biomass_origin_anova_table,
+        biomass_origin_output,
+        diversity_origin_anova_table
+      )
       count_manuscript_stats(manuscript_files = manuscript_stat_files)
     }
   ),
