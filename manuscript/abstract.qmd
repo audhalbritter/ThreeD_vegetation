@@ -2,6 +2,6 @@
 
 Biodiversity is under pressure from multiple global change drivers such as climate and land-use change.
 Theory suggests that these drivers may affect biodiversity indirectly through a similar underlying mechanism, changes in the magnitude and intensity of the dominant plant-plant interactions, which in turn are associated with changes in community biomass.
-We test this hypothesis in a replicated field experiment where we combine warming, nitrogen, clipping, and grazing treatments using a split-plot design across two montane grassland communities.
+We test this hypothesis in a replicated field experiment where we combine climate warming, nitrogen addition, clipping, and grazing treatments using a split-plot design across two montane grassland communities.
 Our study shows that community biomass can be used as a common currency to quantify the magnitude of indirect effects of multiple global change drivers on biodiversity, but direct effects of the drivers are also important.
 Biomass-mediated effects are stronger in a temperature- and nutrient-limited alpine community than in a warmer sub-alpine community, where direct effects of warming and nitrogen dominate.
