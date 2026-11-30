@@ -93,7 +93,7 @@ registerS3method(
 #| label: fig-daily-climate
 #| fig-height: 6
 #| warning: false
-#| fig-cap: "Daily temperature and soil moisture values, measured in unfertilized and unclipped/ungrazed plots in the alpine and sub-alpine sites a) over the period of the experiment (August 2019 - September 2022) and b) over the summer between May and September. Shown are air (15 cm), ground (0 cm), soil temperature (-8 cm), and soil moisture measured with Tomst loggers. Colour indicates the ambient (black) and warming (red) treatment. Air, ground and soil temperature were higher, and soil moisture was lower in the warming treatment, indicated by the star in each panel (P ≤ 0.05)."
+#| fig-cap: "Daily temperature and soil moisture values, measured in unfertilised and unclipped/ungrazed plots in the alpine and sub-alpine sites a) over the period of the experiment (August 2019 - September 2022) and b) over the summer between May and September. Shown are air (15 cm), ground (0 cm), soil temperature (-8 cm), and soil moisture measured with Tomst loggers. Colour indicates the ambient (black) and warming (red) treatment. Air, ground and soil temperature were higher, and soil moisture was lower in the warming treatment, indicated by the star in each panel (P ≤ 0.05)."
 
 tar_load(daily_climate_figure)
 daily_climate_figure
@@ -105,7 +105,7 @@ daily_climate_figure
 
 ```{r}
 #| label: tbl-climate-test
-#| tbl-cap: "Results from linear regression of the effects of warming on average summer (May - September) air, ground, and soil temperature and soil moisture at the alpine and sub-alpine communities for unfertilized and unclipped/ungrazed plots. Shown are regression coefficients (estimates), standard error, t statistics and P value."
+#| tbl-cap: "Results from linear regression of the effects of warming on average summer (May - September) air, ground, and soil temperature and soil moisture at the alpine and sub-alpine communities for unfertilised and unclipped/ungrazed plots. Shown are regression coefficients (estimates), standard error, t statistics and P value."
 
 
 tar_load(microclimate_stats)
@@ -213,7 +213,7 @@ site_table |>
 ```{r}
 #| label: fig-climate
 #| warning: false
-#| fig-cap: "Global change impact on microclimate. Average summer (May–September) air, ground and soil temperature and soil moisture between 2019 and 2022 with increasing nitrogen addition (kg N ha^-1^ y^-1^) at the alpine (upper row) and sub-alpine (lower row) site. The x axis is log transformed, the numbers are on the original scale for ease of interpretation. The colours indicate ambient (grey) and warm conditions (pink) and the shapes and linetypes show the different grazing treatments (circle/solid = control, square/dashed = medium, triangle/dotted = intensive grazing). The points show the raw data, while the lines indicate model predictions with confidence intervals. The capital letters within panels indicate significant model terms (W = warming)."
+#| fig-cap: "Global change impact on microclimate. Average summer (May–September) air, ground and soil temperature and soil moisture between 2019 and 2022 with increasing nitrogen addition (kg N ha^-1^ y^-1^) at the alpine (upper row) and sub-alpine (lower row) site. The x axis is log transformed, the numbers are on the original scale for ease of interpretation. The colours indicate ambient (grey) and warm conditions (red) and the shapes and linetypes show the different clipping treatments (circle/solid = control, square/dashed = medium, triangle/dotted = intensive clipping). The points show the raw data, while the lines indicate model predictions with confidence intervals. The capital letters within panels indicate significant model terms (W = warming)."
 tar_load(climate_figure)
 climate_figure
 ```
@@ -222,7 +222,7 @@ climate_figure
 
 ```{r}
 #| label: tbl-climate
-#| tbl-cap: "Anova table of the effects of warming, nitrogen addition, grazing, and their interactions on air, ground and soil temperature and soil moisture at the alpine and sub-alpine communities. Shown are Sum of Squares, degrees of freedom (df), F statistics and P value. Significant terms (P ≤ 0.05) are in bold. The treatment terms are abbreviated as follows: W = warming, N = nitrogen addition, C = clipping; combined letters indicate interactions (e.g. WxC)"
+#| tbl-cap: "ANOVA table of the effects of warming, nitrogen addition, clipping, and their interactions on air, ground and soil temperature and soil moisture at the alpine and sub-alpine communities. Shown are Sum of Squares, degrees of freedom (df), F statistics and P value. Significant terms (P ≤ 0.05) are in bold. The treatment terms are abbreviated as follows: W = warming, N = nitrogen addition, C = clipping; combined letters indicate interactions (e.g. WxC)."
 
 tar_load(climate_stats)
 climate_stats
@@ -238,7 +238,7 @@ climate_stats
 #| label: fig-bio-calc-coll
 #| echo: false
 #| warning: false
-#| fig-cap: "Calibration of community biomass from cover × height in unclipped, ungrazed (control) subplots. Points show harvested standing biomass against the vegetation-volume proxy (cover × height); the grey line is the fitted linear regression used to estimate biomass for all other subplots. Point colour indicates warming (ambient = black, warming = red) and point size indicates nitrogen addition (log-transformed; legend labels are on the original kg N ha^-1^ y^-1^ scale). R^2^ and R^2^ from regression are shown in the lower right corner."
+#| fig-cap: "Calibration of community biomass from cover × height in unclipped, ungrazed (control) subplots. Points show harvested standing biomass against the vegetation-volume proxy (cover × height); the grey line is the fitted linear regression used to estimate biomass for all other subplots. Point colour indicates warming (ambient = black, warming = red) and point size indicates nitrogen addition (log-transformed; legend labels are on the original kg N ha^-1^ y^-1^ scale). R^2^ and *P* value from regression are shown in the lower right corner."
 
 
 tar_read(standing_biomass_back_fig)
@@ -669,7 +669,7 @@ trait_stats_table
 #| echo: false
 #| warning: false
 #| fig-height: 5
-#| fig-cap: "Relationship of change in community biomass and Shannon diversity at the alpine and sub-alpine site. These are the raw data used in the SEMs. The colours indicate ambient (black) and warm conditions (red) and the shapes show the different clipping treatments (circle = control, square = medium, and triangle = intensive clipping). The size of the symbols indicate the nitrogen addition level. The nitrogen levels are log transformed, the numbers on the legend are on the original scale for ease of interpretation."
+#| fig-cap: "Relationship of change in community biomass and Shannon diversity at the alpine and sub-alpine site. These are the raw data used in the SEMs. The colours indicate ambient (black) and warm conditions (red) and the shapes show the different clipping treatments (circle = control, square = medium, and triangle = intensive clipping). The size of the symbols indicates the nitrogen addition level. The nitrogen levels are log transformed, the numbers on the legend are on the original scale for ease of interpretation."
 
 tar_read(standingB_div_final_figure)
 ```
