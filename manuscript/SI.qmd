@@ -213,7 +213,7 @@ site_table |>
 ```{r}
 #| label: fig-climate
 #| warning: false
-#| fig-cap: "Global change impact on microclimate. Average summer (May–September) air, ground and soil temperature and soil moisture between 2019 and 2022 with increasing nitrogen addition (kg N ha^-1^ y^-1^) at the alpine (upper row) and sub-alpine (lower row) site. The x axis is log transformed, the numbers are on the original scale for ease of interpretation. The colours indicate ambient (grey) and warm conditions (red) and the shapes and linetypes show the different clipping treatments (circle/solid = control, square/dashed = medium, triangle/dotted = intensive clipping). The points show the raw data, while the lines indicate model predictions with confidence intervals. The capital letters within panels indicate significant model terms (W = warming)."
+#| fig-cap: "Global change impact on microclimate. Average summer (May–September) air, ground and soil temperature and soil moisture between 2019 and 2022 with increasing nitrogen addition (kg N ha^-1^ y^-1^) at the alpine (upper row) and sub-alpine (lower row) site. The x axis is log transformed, the numbers are on the original scale for ease of interpretation. The colours indicate ambient (black) and warm conditions (red) and the shapes and linetypes show the different clipping treatments (circle/solid = control, square/dashed = medium, triangle/dotted = intensive clipping). The points show the raw data, while the lines indicate model predictions with confidence intervals. The capital letters within panels indicate significant model terms (W = warming)."
 tar_load(climate_figure)
 climate_figure
 ```
@@ -669,7 +669,7 @@ trait_stats_table
 #| echo: false
 #| warning: false
 #| fig-height: 5
-#| fig-cap: "Relationship of change in community biomass and Shannon diversity at the alpine and sub-alpine site. These are the raw data used in the SEMs. The colours indicate ambient (black) and warm conditions (red) and the shapes show the different clipping treatments (circle = control, square = medium, and triangle = intensive clipping). The size of the symbols indicates the nitrogen addition level. The nitrogen levels are log transformed, the numbers on the legend are on the original scale for ease of interpretation."
+#| fig-cap: "Relationship of change in community biomass and Shannon diversity at the alpine and sub-alpine site. These are the raw data used in the SEMs. The colours indicate ambient (black) and warmed conditions (red) and the shapes show the different clipping treatments (circle = control, square = medium, and triangle = intensive clipping). The size of the symbols indicates the nitrogen addition level. The nitrogen levels are log transformed, the numbers on the legend are on the original scale for ease of interpretation."
 
 tar_read(standingB_div_final_figure)
 ```

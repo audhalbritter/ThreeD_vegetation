@@ -8,7 +8,7 @@ tar_load(manuscript_stats)
 
 ## Author contributions
 
-We follow the CreDiT taxonomy [@noauthor_2019-bh] with degree of contribution, and recognise the following author contributions, Conceptualization (co), Data curation (da), Formal analysis (fo), Funding acquisition (fu), Investigation (in), Methodology (me), Project administration (pr), Resources (re), Software (so), Supervision (su), Validation (va), Visualization (vi), Writing - original draft (wo), and Writing - review & editing (wr), as follows: AHH: lead (da, fo, in, pr, su, va, vi, wo, wr), equal (co, fu, me); DG: equal (co, fu, me, wo, wr); KK: equal (in, me, wr); RJT: equal (me, wr), supporting (fo, va, vi); JMA: equal (wr), supporting (co, me); GA: equal (wr), supporting (me); VV: equal (co, fu, in, su, me, wo, wr).
+We follow the CrediT taxonomy [@noauthor_2019-bh] with degree of contribution, and recognise the following author contributions, Conceptualization (co), Data curation (da), Formal analysis (fo), Funding acquisition (fu), Investigation (in), Methodology (me), Project administration (pr), Resources (re), Software (so), Supervision (su), Validation (va), Visualization (vi), Writing - original draft (wo), and Writing - review & editing (wr), as follows: AHH: lead (da, fo, in, pr, su, va, vi, wo, wr), equal (co, fu, me); DG: equal (co, fu, me, wo, wr); KK: equal (in, me, wr); RJT: equal (me, wr), supporting (fo, va, vi); JMA: equal (wr), supporting (co, me); GA: equal (wr), supporting (me); VV: equal (co, fu, in, su, me, wo, wr).
 
 ## Data and code availability
 
